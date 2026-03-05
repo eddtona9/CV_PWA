@@ -1,0 +1,189 @@
+/* =========================
+   RESET GENERAL
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   ESTILOS GENERALES
+========================= */
+body {
+  font-family: "Zalando Sans Expanded", Arial, Helvetica, sans-serif;
+
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.6;
+  padding: 40px;
+}
+
+/* Limitar ancho del contenido */
+body > header,
+body > section {
+  max-width: 900px;
+  margin: 0 auto 24px auto;
+}
+
+/* =========================
+   ENCABEZADO
+========================= */
+header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+header h1 {
+  font-size: 32px;
+  color: #1f2933;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+header a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+header a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   SECCIONES GENERALES
+========================= */
+section {
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+  font-size: 20px;
+  color: #1f2933;
+  margin-bottom: 16px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #eb2525;
+}
+
+section p {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+/* =========================
+   ARTÍCULOS (EXPERIENCIA / EDUCACIÓN)
+========================= */
+article {
+  margin-bottom: 20px;
+}
+
+article h3 {
+  font-size: 16px;
+  color: #111827;
+  margin-bottom: 4px;
+}
+
+article p {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+/* =========================
+   LISTAS
+========================= */
+ul {
+  margin-left: 20px;
+  list-style-type: disc;
+}
+
+li {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+form {
+  margin-top: 20px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #1f2933;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  font-family: inherit;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #94a3b8;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* Botón */
+button {
+  background-color: #eb2525;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #1e40af;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+
+  header h1 {
+    font-size: 26px;
+  }
+
+  section {
+    padding: 16px;
+  }
+
+  section h2 {
+    font-size: 18px;
+  }
+}
